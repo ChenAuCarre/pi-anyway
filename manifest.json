@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "version": "1.8.0",
+  "upstream_tag": "v1.8.0",
+  "platform": "windows-x64",
+  "release_url": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+  "asset_url": "https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-windows-x64.zip",
+  "zip": {
+    "filename": "pi-windows-x64.zip",
+    "size_bytes": 62045181,
+    "sha256": "0281e77aa0f6f0c7d7dbdc06dd1506595641fc33668bade8ab5e319d686ed879"
+  },
+  "artifacts": [
+    "pi-windows-x64.zip.001",
+    "pi-windows-x64.zip.002",
+    "pi-windows-x64.zip.003"
+  ]
+}
